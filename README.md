@@ -1,4 +1,4 @@
-# Easy Query - 双库双表多数据源查询项目
+# Easy Query - 中间件的使用Demo
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.5-green.svg)](https://spring.io/projects/spring-boot)
