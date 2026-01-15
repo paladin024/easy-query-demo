@@ -3,6 +3,7 @@
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/projects/jdk/21/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.5-green.svg)](https://spring.io/projects/spring-boot)
 [![Easy Query](https://img.shields.io/badge/Easy%20Query-2.8.16-blue.svg)](https://www.easy-query.com/)
+[![EasyQuery GitHub](https://img.shields.io/badge/GitHub-dromara%2Feasy--query-green.svg)](https://github.com/dromara/easy-query)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Latest-blue.svg)](https://www.postgresql.org/)
 [![Dameng](https://img.shields.io/badge/Dameng-8.1.2-red.svg)](https://www.dameng.com/)
 
@@ -93,7 +94,7 @@ public List<User> queryDameng() { ... }
 |------|------|------|
 | **开发语言** | Java | 21 |
 | **应用框架** | Spring Boot | 3.2.5 |
-| **ORM 框架** | Easy Query | 2.8.16 |
+| **ORM 框架** | [Easy Query](https://github.com/dromara/easy-query) | [2.8.16](https://www.easy-query.com/) |
 | **数据库 1** | PostgreSQL | Latest |
 | **数据库 2** | 达梦数据库 | 8.1.2 |
 | **连接池** | HikariCP | (Spring Boot 内置) |
